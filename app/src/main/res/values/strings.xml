@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">UtilityOrders Consumer</string>
+    <string name="orders">Orders</string>
+    <string name="profile">Profile</string>
+    <string name="address">Address</string>
+    <string name="cost_of_work">Cost of work</string>
+    <string name="customers_full_name">Customer\'s full name</string>
+    <string name="sign_in">Sign in</string>
+    <string name="log_in_to_your_account">Log in to your account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_up">Sign up</string>
+    <string name="first_name">First name</string>
+</resources>
