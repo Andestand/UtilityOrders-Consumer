@@ -18,8 +18,8 @@ import org.koin.dsl.module
 import ru.utilityorders.consumer.mobile.BuildConfig
 import ru.utilityorders.consumer.mobile.data.entities.SettingsData
 import ru.utilityorders.consumer.mobile.data.sources.local.SettingsSerializer
-import ru.utilityorders.mobile.core.CoreProvider
-import ru.utilityorders.mobile.core.DefaultCoreProvider
+import ru.utilityorders.consumer.mobile.core.CoreProvider
+import ru.utilityorders.consumer.mobile.core.DefaultCoreProvider
 import java.io.File
 
 val KoinModule = module {

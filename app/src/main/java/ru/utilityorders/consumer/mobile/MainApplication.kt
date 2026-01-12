@@ -9,8 +9,8 @@ import org.koin.core.logger.Level
 import ru.utilityorders.consumer.mobile.di.KoinModule
 import ru.utilityorders.consumer.mobile.di.SourceModule
 import ru.utilityorders.consumer.mobile.di.ViewModelsModule
-import ru.utilityorders.mobile.core.Core
-import ru.utilityorders.mobile.core.CoreProvider
+import ru.utilityorders.consumer.mobile.core.Core
+import ru.utilityorders.consumer.mobile.core.CoreProvider
 
 class MainApplication: Application() {
 
